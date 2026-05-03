@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="finalTask/Client.csproj" Id="b8d44c26-f8e9-4937-a1c0-096ececb486a" />
+  <Project Path="Server/Server.csproj" />
+</Solution>
